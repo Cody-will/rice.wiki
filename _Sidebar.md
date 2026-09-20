@@ -1,6 +1,5 @@
 **rice**
 * [[Home]]
-* [[Overview and Key Features]]
 
 **Use it**
 * [[Installation Configuration and Usage]]
