@@ -1,5 +1,4 @@
 * [[Home]]
-* [[Overview and Key Features]]
 * [[Installation, Configuration, and Usage]]
 * [[Architecture and Data Flow]]
 * [[Wallpaper, Theme, and Bar Workflow]]
