@@ -1,6 +1,6 @@
 * [[Home]]
-* [[Installation, Configuration, and Usage]]
+* [[Installation Configuration and Usage]]
 * [[Architecture and Data Flow]]
-* [[Wallpaper, Theme, and Bar Workflow]]
+* [[Wallpaper Theme and Bar Workflow]]
 * [[Session Management and Hyprland Integration]]
 * [[Development and Contribution Guide]]
